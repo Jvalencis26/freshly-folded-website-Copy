@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Laundry acceptance guidelines for Freshly Folded Laundry Co. in Calvert County, Maryland.">
+<title>Laundry Care Guidelines | Freshly Folded Laundry Co.</title>
+<style>
+:root{--teal:#eaf3f1;--teal-mid:#9fc8c1;--green:#45645f;--deep:#294944;--white:#fbfefd;--muted:#718985;--line:#d7e6e2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--white);color:var(--green);font-family:Georgia,'Times New Roman',serif;line-height:1.65}a{color:inherit}
+header{background:var(--teal);padding:13px 5vw;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:13px;font-weight:bold;letter-spacing:.04em}.brand img{width:58px;height:58px;object-fit:contain}
+nav{display:flex;align-items:center;gap:25px;font-size:13px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--teal-mid);color:var(--deep);padding:12px 22px;border-radius:8px;text-decoration:none;font-size:15px;font-weight:bold}
+.hero{background:var(--teal);text-align:center;padding:58px 22px 48px}.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}h1{font-size:clamp(36px,5vw,50px);font-weight:400;line-height:1.12;margin:12px 0;color:var(--deep)}.hero p{font-size:18px;max-width:700px;margin:0 auto;color:var(--muted)}
+main{padding:44px 22px 70px}.wrap{max-width:850px;margin:auto}.intro,.policy-card,.notice{border:1px solid var(--line);border-radius:9px;padding:28px 32px;margin:0 0 22px;background:var(--white)}.policy-card{background:var(--teal)}h2{font-size:27px;font-weight:400;color:var(--deep);margin:0 0 12px}.intro p,.policy-card p{margin:0 0 12px}.policy-card ul{padding-left:24px;margin:12px 0 0}.policy-card li{padding:5px 0}.policy-card li::marker{color:#6f9990}.notice{background:#f4f9f7}.notice strong{color:var(--deep)}.cta{text-align:center;background:var(--teal);border-radius:8px;padding:30px 20px;margin-top:32px}.cta p{color:var(--muted);margin:0 0 18px}
+footer{background:var(--teal);padding:26px 5vw;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted)}footer a{text-decoration:none}
+@media(max-width:650px){header{align-items:flex-start;flex-direction:column}nav{gap:14px;flex-wrap:wrap}nav a:nth-child(3),nav a:nth-child(4){display:none}.intro,.policy-card,.notice{padding:23px 20px}.hero{padding:45px 20px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="/" aria-label="Freshly Folded Laundry Co. home"><img src="/assets/freshly-folded-logo.png" alt="Freshly Folded Laundry Co. logo"><span>FRESHLY FOLDED<br>LAUNDRY CO.</span></a>
+<nav aria-label="Main navigation"><a href="/">Home</a><a href="/services.html">Services</a><a href="/"#pickup>Pickup &amp; Delivery</a><a class="btn" href="https://mylocalbridge.com/#business/cdfd3201-3ec0-42c2-a845-89be50bd1c22">Book a pickup</a></nav>
+</header>
+<section class="hero"><div class="eyebrow">A little guidance before pickup</div><h1>What belongs in your laundry bag?</h1><p>Everyday family laundry is our specialty. These simple guidelines help us care for your items safely and keep every order running smoothly.</p></section>
+<main><div class="wrap">
+<section class="intro"><h2>Everyday laundry, handled with care</h2><p>Freshly Folded is a home-based wash, dry and fold service. To protect your clothing, our equipment, our home, and other customers’ laundry, we can only accept everyday laundry that can be safely processed with standard laundry methods.</p><p>Some items need specialty cleaning or require handling beyond what our service can provide. Please check your bag before pickup.</p></section>
+<section class="policy-card"><h2>Please leave these items out</h2><p>For everyone’s safety, we’re unable to accept:</p><ul>
+<li>Heavily soiled items.</li>
+<li>Items contaminated with feces, urine, vomit, or significant amounts of blood.</li>
+<li>Laundry with strong cigarette, cigar, marijuana, or chemical odors.</li>
+<li>Items affected by mold or mildew.</li>
+<li>Items containing bed bugs, fleas, or other pests.</li>
+<li>Items contaminated with gasoline, motor oil, paint, solvents, or other hazardous substances.</li>
+<li>Dry-clean-only garments or specialty pieces that require professional cleaning.</li>
+</ul></section>
+<section class="notice"><h2>What about everyday stains?</h2><p>Everyday stains happen! We’ll treat normal stains appropriately and do our best with each load. However, stain removal cannot be guaranteed.</p></section>
+<section class="policy-card"><h2>Before your pickup</h2><p>By booking a pickup, you confirm that the laundry you provide does not contain any of the items or conditions listed above.</p><p>If an item does not meet these guidelines, it may be returned untreated. If a bag cannot be safely processed, we may need to decline the order and return it without washing.</p></section>
+<section class="cta"><h2>Not sure about an item?</h2><p>Reach out before your pickup and we’ll be happy to help clarify.</p><a class="btn" href="mailto:freshlyfoldedco@gmail.com?subject=Laundry%20care%20question">Email Freshly Folded</a></section>
+</div></main>
+<footer><div><strong>Freshly Folded Laundry Co.</strong><br>by Nest &amp; Reset Co.<br>A mom-owned pickup &amp; delivery laundry service for busy families.</div><div>Calvert County, MD<br><a href="mailto:freshlyfoldedco@gmail.com">freshlyfoldedco@gmail.com</a><br>© <span id="year"></span> Freshly Folded Laundry Co.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
